@@ -1,0 +1,36 @@
+# Build
+/build/
+/cmake-build-*/
+*/build/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+Makefile
+
+# Binaries / libs
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.log
+
+# Third-party / local deps
+/vendor/
+/third_party/
+/external/
+/opencv/build/
